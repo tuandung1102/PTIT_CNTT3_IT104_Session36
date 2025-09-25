@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "taskName": "Hoàn thành báo cáo tuần",
+      "completed": false,
+      "priority": "low"
+    },
+    {
+      "id": 2,
+      "taskName": "Chuẩn bị slide thuyết trình",
+      "completed": true,
+      "priority": "medium"
+    },
+    {
+      "id": 3,
+      "taskName": "Cập nhật tài liệu dự án",
+      "completed": false,
+      "priority": "low"
+    },
+    {
+      "id": 4,
+      "taskName": "Kiểm thử chức năng đăng nhập",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": 5,
+      "taskName": "Họp nhóm sprint planning",
+      "completed": true,
+      "priority": "medium"
+    }
+  ]
+}
